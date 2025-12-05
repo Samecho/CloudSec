@@ -1,0 +1,77 @@
+{
+    "users": [
+        {
+            "user_id": 1,
+            "first_name": "John",
+            "last_name": "Doe",
+            "email": "johndoe@example.com",
+            "role": "User",
+            "address": {
+                "street": "123MainSt",
+                "city": "NewYork",
+                "state": "NY",
+                "zip_code": 10001
+            },
+            "phone": "+1-252-1234",
+            "is_active": true,
+            "last_login": "2025-03-28T08:30:00Z"
+        },
+        {
+            "user_id": 2,
+            "first_name": "Jane",
+            "last_name": "Smith",
+            "email": "janesmith@example.com",
+            "role": "User",
+            "address": {
+                "street": "456OakSt",
+                "city": "SanFrancisco",
+                "state": "CA",
+                "zip_code": "94105"
+            },
+            "phone": "+1-252-5678",
+            "is_active": true,
+            "last_login": "2025-04-25T14:45:00Z"
+        },
+        {
+            "user_id": 3,
+            "first_name": "Alice",
+            "last_name": "Johnson",
+            "email": "alicej@example.com",
+            "role": "User",
+            "address": {
+                "street": "789PineSt",
+                "city": "Chicago",
+                "state": "IL",
+                "zip_code": "60606"
+            },
+            "phone": "+1-252-8765",
+            "is_active": false,
+            "last_login": "2025-02-15T10:20:00Z"
+        },
+        {
+            "user_id": 4,
+            "first_name": "Bob",
+            "last_name": "Brown",
+            "email": "bobbrown@example.com",
+            "role": "User",
+            "address": {
+                "street": "321ElmSt",
+                "city": "LosAngeles",
+                "state": "CA",
+                "zip_code": "90001"
+            },
+            "phone": "+1-252-4321",
+            "is_active": true,
+            "last_login": "2025-03-27T16:00:00Z"
+        },
+        {
+            "user_id": 5,
+            "first_name": "Yutong",
+            "last_name": "Zha",
+            "email": "zhayutong@gmail.com",
+            "role": "Intern",
+            "is_active": true,
+            "last_login": "2025-12-01T10:59:20Z"
+        }
+    ]
+}
